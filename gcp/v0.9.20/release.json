@@ -1,0 +1,32 @@
+{
+  "buildArgs": {
+    "AUDIT_CONFIG_COMMITMENT": "0xc7dc2a60e8471d34f00c728e54f636c14ec2a78592f98115cfc6195db27a0fff",
+    "AUDIT_GCP_SECRETS": "AUDIT_SECRET_CONFIG=projects/stunning-choir-314214/secrets/cosigner-config-v0-9-20/versions/latest,AUDIT_SECRET_TELEGRAM_BOT_TOKEN=projects/stunning-choir-314214/secrets/cosigner-telegram-bot-token/versions/latest",
+    "AUDIT_GCP_WORKLOAD_PROVIDER": "//iam.googleapis.com/projects/688756383580/locations/global/workloadIdentityPools/cosigner-pool/providers/cosigner-attestation",
+    "AUDIT_MODES": "light,level1,lane-finance,transitions",
+    "AUDIT_PRICE_SOURCE": "binance-futures",
+    "AUDIT_RELEASE_TAG": "v0.9.20",
+    "GIT_COMMIT": "5e49957a98365c1170f43f1ad9aa146a25919e34",
+    "SOURCE_DATE_EPOCH": "1796568300",
+    "TEE_CODE_HASH": "code-76643c9447003956ee92b770278e9b3d31e7c0b6"
+  },
+  "configCommitment": "0xc7dc2a60e8471d34f00c728e54f636c14ec2a78592f98115cfc6195db27a0fff",
+  "contextPaths": [
+    "shared",
+    "backend",
+    "tee/go.mod",
+    "tee/go.sum",
+    "tee/internal",
+    "tee/replay",
+    "skills/analyze-perpetual-user-health/scripts/calculate_health_score.py"
+  ],
+  "debug": false,
+  "image": "asia-northeast1-docker.pkg.dev/stunning-choir-314214/cosigner/cosigner-audit",
+  "imageDigest": "sha256:3bb68d3e59937f4913c129afa04efb8264dc2a95881794dacbbb9b5cae4fa971",
+  "platform": "gcp",
+  "priceSource": "binance-futures",
+  "sourceCommit": "5e49957a98365c1170f43f1ad9aa146a25919e34",
+  "tag": "v0.9.20",
+  "teeCodeHash": "code-76643c9447003956ee92b770278e9b3d31e7c0b6",
+  "workloadPool": "cosigner-pool"
+}
